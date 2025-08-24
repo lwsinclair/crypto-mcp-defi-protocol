@@ -1,3 +1,5 @@
+[![MSeeP.ai Security Assessment Badge](https://mseep.net/pr/hive-intel-crypto-mcp-defi-protocol-badge.png)](https://mseep.ai/app/hive-intel-crypto-mcp-defi-protocol)
+
 # Hive MCP DeFi Protocol Analytics
 
 ## Overview
